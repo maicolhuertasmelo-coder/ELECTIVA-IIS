@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Electiva II - Modelos de Servicio e Implementación</title>
+  <style>
+    /* Reset básico */
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #f0f4f8;
+      display: flex;
+      min-height: 100vh;
+      color: #222;
+    }
+
+    /* Barra lateral */
+    nav {
+      width: 220px;
+      background-color: #0025f8b4;
+      color: white;
+      padding: 20px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+    nav h2 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+    }
+    nav ul li {
+      margin: 15px 0;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      display: block;
+      padding: 8px 12px;
+      border-radius: 6px;
+      transition: background-color 0.3s ease;
+    }
+    nav ul li a:hover {
+      background-color: #0018b7;
+    }
+
+    /* Contenido principal */
+    main {
+      flex-grow: 1;
+      padding: 30px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    header h1 {
+      color: #0025f8;
+      margin-bottom: 10px;
+    }
+
+    /* Acordeones */
+    .accordion {
+      background-color: white;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      box-shadow: 0 2px 6px rgb(0 0 0 / 0.1);
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+    .accordion button {
+      background-color: #17d9e7;
+      color: #000;
+      cursor: pointer;
+      padding: 15px 20px;
+      width: 100%;
+      border: none;
+      text-align: left;
+      outline: none;
+      font-size: 1.1rem;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-radius: 8px;
+      transition: background-color 0.3s ease;
+    }
+    .accordion button:hover {
+      background-color: #13c4d3;
+    }
+    .accordion button:after {
+      content: '+';
+      font-size: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+    .accordion button.active:after {
+      content: '-';
+      transform: rotate(180deg);
+    }
+    .panel {
+      padding: 0 20px 20px 20px;
+      background-color: #fff;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+
+    /* Imágenes centradas y responsivas */
+    .image-container {
+      text-align: center;
+      margin: 15px 0;
+    }
+    .image-container img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    footer {
+      background-color: #343a40;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 50px;
+      border-radius: 8px;
+    }
+
+    /* Scroll suave */
+    html {
+      scroll-behavior: smooth;
+    }
+
+  </style>
+</head>
+<body>
+  <nav>
+    <h2>Índice</h2>
+    <ul>
+      <li><a href="#modelos-servicio">Modelos de Servicio</a></li>
+      <li><a href="#saas">SaaS</a></li>
+      <li><a href="#paas">PaaS</a></li>
+      <li><a href="#iaas">IaaS</a></li>
+      <li><a href="#modelos-implementacion">Modelos de Implementación</a></li>
+      <li><a href="#nube-privada">Nube Privada</a></li>
+      <li><a href="#nube-comunitaria">Nube Comunitaria</a></li>
+      <li><a href="#nube-publica">Nube Pública</a></li>
+      <li><a href="#nube-hibrida">Nube Híbrida</a></li>
+    </ul>
+    <p style="margin-top: 50px; font-size: 0.9rem;">Autores: Maicol Melo y Victor Melo</p>
+  </nav>
+
+  <main>
+    <header>
+      <h1>Modelos de Servicios y Modelos de Implementación</h1>
+    </header>
+
+    <section id="modelos-servicio">
+      <h2>¿Qué son y cómo se clasifican los modelos de Servicios?</h2>
+      <p>En los tipos de modelo de servicios existen una gran variedad, a continuación nombraremos cada modelo:</p>
+      <div class="image-container">
+        <img src="C:\Users\lab.inf3\Desktop\MODELO DE SERVICIO.png" alt="Modelo de Servicios" />
+      </div>
+
+      <div class="accordion">
+        <button id="saas">MODELO SaaS (Software as a Service)</button>
+        <div class="panel">
+          <p>El modelo SaaS permite al usuario acceder a aplicaciones en la nube sin gestionar la infraestructura subyacente, ya que el proveedor se encarga de su operación y mantenimiento.</p>
+          <h5>Ejemplos:</h5>
+          <ul>
+            <li>Correo Electrónico y Aplicaciones de Oficina</li>
+            <li>Recursos Humanos</li>
+            <li>Facturación</li>
+            <li>Finanzas</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <button id="paas">MODELO PaaS (Platform as a Service)</button>
+        <div class="panel">
+          <p>El modelo PaaS permite al usuario desplegar sus propias aplicaciones en la nube utilizando herramientas y lenguajes compatibles con el proveedor. Aunque no controla la infraestructura subyacente, sí gestiona las aplicaciones y ciertas configuraciones del entorno. El proveedor se encarga del mantenimiento, soporte y operación de la plataforma.</p>
+          <h5>Ejemplos:</h5>
+          <ul>
+            <li>Inteligencia de Negocios</li>
+            <li>Base de Datos</li>
+            <li>Desarrollo y Pruebas</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <button id="iaas">MODELO IaaS (Infrastructure as a Service)</button>
+        <div class="panel">
+          <p>El modelo IaaS ofrece al usuario recursos básicos como procesamiento, almacenamiento y redes, permitiéndole desplegar y ejecutar software, incluidos sistemas operativos y aplicaciones. Aunque no controla la infraestructura física, sí tiene control sobre el software y algunos componentes de red.</p>
+          <h5>Ejemplos:</h5>
+          <ul>
+            <li>Copia de Seguridad y Recuperación</li>
+            <li>Compute</li>
+            <li>Redes de Distribución de Contenido</li>
+            <li>Gestión de Servicios</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="modelos-implementacion">
+      <h2>¿Qué son y cómo se clasifican los modelos de Implementación?</h2>
+      <div class="image-container">
+        <img src="C:\Users\lab.inf3\Desktop\Modelo de ImplementacionI.png" alt="Modelo de Implementación" />
+      </div>
+      <p>Existen varios tipos de nubes, los cuales varían según las necesidades, el modelo de servicio y la forma de despliegue. Esta clasificación depende de la ubicación de las aplicaciones y de los usuarios que pueden acceder a ellas.</p>
+
+      <div class="accordion">
+        <button id="nube-privada">Nube Privada</button>
+        <div class="panel">
+          <div class="image-container">
+            <img src="C:\Users\lab.inf3\Desktop\NUBE PRIVADA.png" alt="Nube Privada" />
+          </div>
+          <p>Una nube privada ofrece acceso exclusivo a los recursos computacionales a una sola organización. Puede ser gestionada por la propia organización o por un tercero, y estar alojada localmente o en instalaciones externas.</p>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <button id="nube-comunitaria">Nube Comunitaria</button>
+        <div class="panel">
+          <div class="image-container">
+            <img src="C:\Users\lab.inf3\Desktop\Nube cominitaria.png" alt="Nube Comunitaria" />
+          </div>
+          <p>Una nube comunitaria está diseñada para un grupo de organizaciones con intereses comunes, como seguridad o cumplimiento normativo. Puede ser gestionada por las propias organizaciones o por un tercero, y alojarse localmente o en una empresa externa. Permite el acceso compartido a recursos entre las organizaciones participantes, ya sea en el sitio o mediante una infraestructura subcontratada.</p>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <button id="nube-publica">Nube Pública</button>
+        <div class="panel">
+          <div class="image-container">
+            <img src="C:\Users\lab.inf3\Desktop\Nube Publica.png" alt="Nube Pública" />
+          </div>
+          <p>Una nube pública ofrece infraestructura y recursos informáticos accesibles al público general mediante una red pública, siendo propiedad de una organización que vende servicios a múltiples clientes.</p>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <button id="nube-hibrida">Nube Híbrida</button>
+        <div class="panel">
+          <div class="image-container">
+            <img src="C:\Users\lab.inf3\Desktop\Nube Hibrida.png" alt="Nube Híbrida" />
+          </div>
+          <p>Una nube híbrida combina dos o más tipos de nubes diferentes, ya sean privadas, comunitarias o públicas, conectadas mediante tecnología que facilita la portabilidad de datos y aplicaciones entre ellas.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 21/08/2025. Electiva II UCC.</p>
+    </footer>
+  </main>
+
+  <script>
+    // Script para togglear acordeones
+    const accordions = document.querySelectorAll('.accordion button');
+
+    accordions.forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.classList.toggle('active');
+        const panel = btn.nextElementSibling;
+        if (btn.classList.contains('active')) {
+          panel.style.maxHeight = panel.scrollHeight + 'px';
+        } else {
+          panel.style.maxHeight = null;
+        }
+      });
+    });
+  </script>
+</body>
+</html>
