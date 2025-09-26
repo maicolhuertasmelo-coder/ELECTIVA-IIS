@@ -157,6 +157,8 @@
       <li><a href="#nube-comunitaria">Nube Comunitaria</a></li>
       <li><a href="#nube-publica">Nube Pública</a></li>
       <li><a href="#nube-hibrida">Nube Híbrida</a></li>
+      <li><a href="#vercel">Vercel</a></li>
+      <li><a href="#framevercel">Framework Soportados por Vercel</a></li>
     </ul>
     <p style="margin-top: 50px; font-size: 0.9rem;">Autores: Maicol Melo y Victor Melo</p>
   </nav>
@@ -260,6 +262,37 @@
           </div>
           <p>Una nube híbrida combina dos o más tipos de nubes diferentes, ya sean privadas, comunitarias o públicas, conectadas mediante tecnología que facilita la portabilidad de datos y aplicaciones entre ellas.</p>
         </div>
+      </div>
+
+       <div class="accordion">
+        <button id="vercel">Introduccion a Vercel</button>
+        <div class="panel">
+          <p>Vercel es una plataforma de despliegue de aplicaciones web que permite a los desarrolladores construir, probar y desplegar aplicaciones con facilidad, sin necesidad de gestionar la infraestructura. Está optimizada para aplicaciones JAMstack (JavaScript, APIs y Markup), pero es flexible para diversos enfoques.</p>
+          <h5>Caracteristicas</h5>
+          <ul>
+            <li>Despliegue instantáneo: Con Vercel, puedes desplegar tu aplicación en cuestión de segundos usando un flujo continuo desde tu repositorio de Git (GitHub, GitLab, Bitbucket).</li>
+            <li>Desarrollo local: Con la herramienta vercel dev, puedes simular el entorno de producción localmente antes de hacer un despliegue.</li>
+            <li>Red global de edge nodes: Distribuye tu aplicación en una red de servidores en todo el mundo para garantizar tiempos de respuesta rápidos y baja latencia.</li>  
+            <li>Escalabilidad automática: Vercel gestiona automáticamente la infraestructura detrás de tu aplicación, escalando según sea necesario sin que tengas que preocuparte por la configuración manual de servidores o el mantenimiento.</li>
+            <li>Funciones serverless: Puedes escribir funciones backend que se ejecutan en la nube sin tener que administrar servidores, simplificando la arquitectura de tu aplicación.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="accordion">
+        <button id="framevercel">Frameworks de Vercel</button>
+        <div class="panel">
+          <p>Vercel soporta una amplia gama de frameworks y tecnologías, ofreciendo optimización y características específicas para cada uno. Aquí están los principales frameworks que Vercel soporta y las características asociadas:</p>
+          <h5>Next.js</h5>
+          
+            <li>Optimización nativa: Vercel fue creado por los mismos desarrolladores de Next.js, lo que lo convierte en la plataforma más optimizada para este framework. Ofrece características avanzadas como:</li>
+            <li> SSG (Static Site Generation) y SSR (Server-Side Rendering).</li>
+            <li>Incremental Static Regeneration (ISR) para generar páginas estáticas de forma incremental.</li>
+            <li>Funciones de edge para ejecutar código lo más cerca posible del usuario.</li>
+            <li>Despliegue automático: Con Next.js en Vercel, puedes aprovechar el despliegue instantáneo y la creación de entornos de vista previa para cada Pull Request.</li>
+          <h5>React</h5>
+            <li>Soporte completo para aplicaciones React, incluyendo SSR y SSG con Next.js, o aplicaciones React tradicionales con rutas estáticas.</li>
+            <li>Vercel optimiza las aplicaciones React al generar los archivos estáticos y distribuirlos globalmente para una carga más rápida.</li>
+          </div>
       </div>
     </section>
 
